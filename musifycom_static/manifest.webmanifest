@@ -1,0 +1,15 @@
+{
+  "name": "MUSIFYCOM",
+  "short_name": "MUSIFYCOM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07080a",
+  "theme_color": "#07080a",
+  "icons": [
+    {
+      "src": "assets/musifycom-logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
