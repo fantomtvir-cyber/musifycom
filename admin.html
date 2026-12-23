@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><title>مدیریت محتوا | MUSIFYCOM</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><img src="assets/musifycom-logo.png" alt="MUSIFYCOM"><span>MUSIFYCOM <small>مدیریت محتوا</small></span></a><a class="back" href="index.html">بازگشت به سایت ↗</a></header>
+  <main class="wrap">
+    <section class="intro"><span class="eyebrow">CONTENT MANAGER</span><h1>مدیریت آهنگ‌ها</h1><p>اطلاعات آهنگ‌ها را مدیریت کن و فایل کاور و MP3 را مستقیم از کامپیوتر انتخاب و آپلود کن.</p></section>
+    <section class="notice"><b>توجه:</b> برای آپلود آنلاین، اتصال R2 و رمز مدیریت باید یک‌بار در تنظیمات Cloudflare فعال شود.</section>
+    <section class="toolbar"><div class="stats"><strong id="total">۰</strong><span>آهنگ ثبت‌شده</span></div><div class="actions"><label class="admin-key">رمز مدیریت<input id="admin-password" type="password" autocomplete="current-password" placeholder="رمز Cloudflare"></label><button class="btn secondary" id="load-default">بارگذاری فهرست سایت</button></div></section>
+    <div class="layout">
+      <section class="panel form-panel"><div class="panel-head"><h2 id="form-title">افزودن آهنگ</h2><span class="step">۰۱ / اطلاعات</span></div>
+        <form id="song-form">
+          <input type="hidden" id="edit-id">
+          <label>عنوان آهنگ<input id="title" required maxlength="120" placeholder="مثلاً نام آهنگ"></label>
+          <div class="two"><label>نام خواننده<input id="artist" required maxlength="100" placeholder="نام خواننده"></label><label>شناسه خواننده<input id="artistId" maxlength="100" placeholder="artist-name"></label></div>
+          <div class="two"><label>نام آلبوم<input id="album" maxlength="100" placeholder="نام آلبوم یا تک‌آهنگ"></label><label>سبک موسیقی<select id="genre"><option>پاپ</option><option>رپ</option><option>سنتی</option><option>راک</option><option>الکترونیک</option><option>محلی</option><option>بی‌کلام</option><option>سایر</option></select></label></div>
+          <div class="two"><label>سال انتشار<input id="year" inputmode="numeric" maxlength="4" placeholder="۲۰۲۶"></label><label>شناسه آهنگ<input id="song-id" maxlength="100" placeholder="track-004"></label></div>
+          <label>فایل تصویر کاور<input id="cover-file" type="file" accept="image/jpeg,image/png,image/webp"><small>JPG، PNG یا WebP. در ویرایش، بدون انتخاب فایل جدید کاور قبلی حفظ می‌شود.</small><span id="cover-name" class="file-name">فایلی انتخاب نشده</span></label>
+          <label>فایل صوتی آهنگ<input id="audio-file" type="file" accept="audio/mpeg,audio/mp3,audio/wav,audio/ogg,audio/mp4"><small>فقط فایل صوتی‌ای را انتخاب کن که حق انتشارش را داری.</small><span id="audio-name" class="file-name">فایلی انتخاب نشده</span></label>
+          <label>توضیحات<textarea id="description" rows="3" maxlength="500" placeholder="توضیح کوتاه درباره آهنگ"></textarea></label>
+          <div class="form-actions"><button class="btn primary" type="submit" id="save">ذخیره آهنگ</button><button class="btn secondary" type="button" id="cancel" hidden>لغو ویرایش</button></div>
+          <p class="hint" id="form-hint">عنوان، خواننده و فایل صوتی برای آهنگ جدید لازم هستند. برای آپلود آنلاین، اتصال R2 لازم است.</p>
+        </form>
+      </section>
+      <section class="panel list-panel"><div class="panel-head"><h2>فهرست آهنگ‌ها</h2><span class="step">۰۲ / مدیریت</span></div><input class="search" id="filter" placeholder="جست‌وجوی آهنگ یا خواننده..."><div id="song-list" class="song-list"><div class="empty">در حال بارگذاری فهرست...</div></div></section>
+    </div>
+    <footer>موزیفای، بزرگ‌ترین مرجع دانلود آهنگ در خاورمیانه.</footer>
+  </main>
+  <script src="admin.js"></script>
+</body></html>
