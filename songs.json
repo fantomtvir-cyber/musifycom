@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sample-1",
+    "title": "نمونه آهنگ اول",
+    "artist": "نام خواننده",
+    "genre": "پاپ",
+    "cover": "assets/covers/cover-placeholder.png",
+    "audio": "",
+    "description": "این یک آهنگ نمونه برای نمایش ساختار سایت است. اطلاعات آن را با آهنگ‌های مجاز خودت جایگزین کن.",
+    "year": "2026",
+    "album": "تک‌آهنگ",
+    "plays": 0,
+    "artistId": "نام-خواننده"
+  },
+  {
+    "id": "sample-2",
+    "title": "نمونه آهنگ دوم",
+    "artist": "نام خواننده",
+    "genre": "رپ",
+    "cover": "assets/covers/cover-placeholder.png",
+    "audio": "",
+    "description": "برای اضافه کردن آهنگ، فایل صوتی و کاور را در پوشه‌های مربوط قرار بده و songs.json را ویرایش کن.",
+    "year": "2026",
+    "album": "تک‌آهنگ",
+    "plays": 0,
+    "artistId": "نام-خواننده"
+  },
+  {
+    "id": "sample-3",
+    "title": "نمونه آهنگ سوم",
+    "artist": "نام خواننده",
+    "genre": "سنتی",
+    "cover": "assets/covers/cover-placeholder.png",
+    "audio": "",
+    "description": "این محتوای آزمایشی است و فایل صوتی واقعی ندارد.",
+    "year": "2026",
+    "album": "تک‌آهنگ",
+    "plays": 0,
+    "artistId": "نام-خواننده"
+  }
+]
